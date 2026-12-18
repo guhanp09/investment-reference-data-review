@@ -1,0 +1,329 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Investment Reference Data Review</title>
+  <style>
+    :root{color-scheme:light;--ink:#12283a;--quiet:#445c6b;--line:#d7e3e9;--paper:#fff;--surface:#f1f6f8;}
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--surface);color:var(--ink);font:16px/1.52 system-ui,sans-serif}
+    main{max-width:980px;padding:36px clamp(18px,5vw,56px) 48px;margin:auto}
+    h1{font-size:clamp(1.8rem,5vw,3rem);letter-spacing:-.045em;line-height:1.04;margin:0 0 14px}
+    h2{font-size:1.25rem;line-height:1.2;margin:0}
+    h3{font-size:1rem;margin:0 0 .5rem}
+    p{margin:.65em 0}
+    .intro{max-width:60ch;margin:0 0 16px}
+    .status{margin:18px 0 25px;padding:0;border:1px solid var(--line);border-radius:8px;background:var(--paper);display:grid;grid-template-columns:repeat(4,1fr);list-style:none}
+    .status li{display:grid;padding:12px 16px;border-right:1px solid var(--line)}
+    .status li:last-child{border-right:0}
+    .status strong{font-size:1.55rem;line-height:1.2}
+    .status span,.muted{color:var(--quiet)}
+    .controls{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin:20px 0 10px}
+    label{font-size:.88rem;font-weight:650}
+    select{margin-left:8px;font:inherit;padding:5px 8px;background:var(--paper);color:var(--ink);border:1px solid #8b9fab;border-radius:4px}
+    details{border:1px solid var(--line);border-radius:6px;background:var(--paper);margin-top:6px}
+    summary{cursor:pointer;padding:10px 14px;display:grid;grid-template-columns:1fr auto;align-items:center;gap:10px;list-style:none;font-weight:650}
+    summary::-webkit-details-marker{display:none}
+    summary span::before{content:"+";display:inline-block;width:1.15rem;color:var(--quiet)}
+    details[open] summary span::before{content:"−"}
+    summary b{font-size:.78rem;padding:3px 8px;border-radius:4px;white-space:nowrap}
+    .ready{background:#e2f4ec;color:#17553a}.review{background:#ffefcf;color:#644600}.blocked{background:#fde7e5;color:#782622}.deferred{background:#e9eef5;color:#284668}
+    .detail{padding:0 16px 12px;border-top:1px solid var(--line)}
+    .feeds{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:12px 0}
+    .feeds>div{background:var(--surface);border:1px solid var(--line);padding:12px;border-radius:5px}
+    dl{margin:0;display:grid;grid-template-columns:1fr 1.15fr;gap:3px 9px;font-size:.88rem}
+    dd{margin:0;overflow-wrap:anywhere}
+    dt{color:var(--quiet)}
+    .hash{font:13px/1.5 ui-monospace,monospace;overflow-wrap:anywhere}
+    a{color:#174f78;text-underline-offset:2px}
+    :focus-visible{outline:3px solid #195b82;outline-offset:2px}
+    [hidden]{display:none}
+    @media(max-width:620px){
+      .status{grid-template-columns:repeat(2,1fr)}
+      .status li:nth-child(2){border-right:0}
+      .status li:nth-child(-n+2){border-bottom:1px solid var(--line)}
+      .feeds{grid-template-columns:1fr}
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Investment Reference Data Review</h1>
+    <p class="intro">Review proposed advisory catalog changes against two synthetic feeds. Open a case to compare share-class identity, source values and approval evidence.</p>
+    <p class="muted">Release cut 2026-12-18 · 5 changes passed the simulated approval gate</p>
+    <ul class="status" aria-label="Review statuses"><li><strong>7</strong><span>Ready for review</span></li><li><strong>3</strong><span>Needs evidence</span></li><li><strong>7</strong><span>Blocked</span></li><li><strong>1</strong><span>Deferred</span></li></ul>
+    <div class="controls">
+      <h2>Proposed changes</h2>
+      <label>Status <select id="filter">
+        <option value="all">All changes</option><option value="ready">Ready for review</option>
+        <option value="review">Needs evidence</option><option value="blocked">Blocked</option>
+        <option value="deferred">Deferred</option>
+      </select></label>
+    </div>
+    <div id="changes">
+    <details data-status="ready">
+      <summary><span>Confirm ETF listing</span><b class="ready">Ready for review</b></summary>
+      <div class="detail">
+        <p class="muted">ETF · UMA ·
+          Add · effective 2026-12-18</p>
+        <p><strong>Vanguard 500 Index Fund / ETF Shares</strong><br><span class="hash">0000036405 / S000002839 / C000092055</span></p>
+        <p>Both sources support the requested change. A second person must approve release.</p>
+        <p><strong>Release Reviewer</strong> · Check the evidence version and record a second-person decision.</p>
+        <p><a href="https://www.sec.gov/Archives/edgar/data/36405/000003640526000229/0000036405-26-000229-index-headers.html">SEC filing and share-class identifiers</a></p>
+        <div class="feeds"><div><h3>feed-a</h3><dl><dt>Observed on</dt><dd>2026-12-18</dd><dt>registrant cik</dt><dd>0000036405</dd><dt>series id</dt><dd>S000002839</dd><dt>class id</dt><dd>C000092055</dd><dt>ticker</dt><dd>VOO</dd><dt>Lifecycle</dt><dd>active</dd><dt>expense bps</dt><dd>17</dd></dl></div><div><h3>feed-b</h3><dl><dt>Observed on</dt><dd>2026-12-18</dd><dt>registrant cik</dt><dd>0000036405</dd><dt>series id</dt><dd>S000002839</dd><dt>class id</dt><dd>C000092055</dd><dt>ticker</dt><dd>VOO</dd><dt>Lifecycle</dt><dd>active</dd><dt>expense bps</dt><dd>17</dd></dl></div></div>
+        <p class="muted">Release decision · published</p>
+        <p class="hash">Evidence SHA-256 · 04a93fbbf12cd0f82b71f5d8a6934a676825ba844fb9e4c92fcad3f0610a6209</p>
+      </div>
+    </details>
+    <details data-status="ready">
+      <summary><span>Refresh mutual-fund profile</span><b class="ready">Ready for review</b></summary>
+      <div class="detail">
+        <p class="muted">Mutual fund · PMA ·
+          Update · effective 2026-12-18</p>
+        <p><strong>Vanguard 500 Index Fund / Admiral Shares</strong><br><span class="hash">0000036405 / S000002839 / C000007774</span></p>
+        <p>Both sources support the requested change. A second person must approve release.</p>
+        <p><strong>Release Reviewer</strong> · Check the evidence version and record a second-person decision.</p>
+        <p><a href="https://www.sec.gov/Archives/edgar/data/36405/000003640526000229/0000036405-26-000229-index-headers.html">SEC filing and share-class identifiers</a></p>
+        <div class="feeds"><div><h3>feed-a</h3><dl><dt>Observed on</dt><dd>2026-12-18</dd><dt>registrant cik</dt><dd>0000036405</dd><dt>series id</dt><dd>S000002839</dd><dt>class id</dt><dd>C000007774</dd><dt>ticker</dt><dd>VFIAX</dd><dt>Lifecycle</dt><dd>active</dd><dt>expense bps</dt><dd>22</dd></dl></div><div><h3>feed-b</h3><dl><dt>Observed on</dt><dd>2026-12-18</dd><dt>registrant cik</dt><dd>0000036405</dd><dt>series id</dt><dd>S000002839</dd><dt>class id</dt><dd>C000007774</dd><dt>ticker</dt><dd>VFIAX</dd><dt>Lifecycle</dt><dd>active</dd><dt>expense bps</dt><dd>22</dd></dl></div></div>
+        <p class="muted">Release decision · published</p>
+        <p class="hash">Evidence SHA-256 · 5bd3f0626fe21f2962db5c0e827ba0b60f08614e98b9f03258270ab48cc2ed02</p>
+      </div>
+    </details>
+    <details data-status="blocked">
+      <summary><span>Same ticker attached to a sibling share class</span><b class="blocked">Blocked</b></summary>
+      <div class="detail">
+        <p class="muted">Mutual fund · UMA ·
+          Update · effective 2026-12-18</p>
+        <p><strong>Vanguard Total Stock Market Index Fund / Admiral Shares</strong><br><span class="hash">0000036405 / S000002848 / C000007806</span></p>
+        <p>A source supplied a different immutable fund or share-class identity.</p>
+        <p><strong>Reference Data</strong> · Ask for the registrant, series and class identifiers before reopening this item.</p>
+        <p><a href="https://www.sec.gov/Archives/edgar/data/36405/000003640526000229/0000036405-26-000229-index-headers.html">SEC filing and share-class identifiers</a></p>
+        <div class="feeds"><div><h3>feed-a</h3><dl><dt>Observed on</dt><dd>2026-12-18</dd><dt>registrant cik</dt><dd>0000036405</dd><dt>series id</dt><dd>S000002848</dd><dt>class id</dt><dd>C000007806</dd><dt>ticker</dt><dd>VTSAX</dd><dt>Lifecycle</dt><dd>active</dd><dt>expense bps</dt><dd>21</dd></dl></div><div><h3>feed-b</h3><dl><dt>Observed on</dt><dd>2026-12-18</dd><dt>registrant cik</dt><dd>0000036405</dd><dt>series id</dt><dd>S000002848</dd><dt>class id</dt><dd>C000007805</dd><dt>ticker</dt><dd>VTSAX</dd><dt>Lifecycle</dt><dd>active</dd><dt>expense bps</dt><dd>21</dd></dl></div></div>
+        <p class="muted">Release decision · evaluation hold</p>
+        <p class="hash">Evidence SHA-256 · e32f91bb7c3fc937be9ebf5d20337f26f53a2334ab5a6312cbd5d9bcb1b4b961</p>
+      </div>
+    </details>
+    <details data-status="review">
+      <summary><span>Expense ratios disagree</span><b class="review">Needs evidence</b></summary>
+      <div class="detail">
+        <p class="muted">ETF · UMA ·
+          Update · effective 2026-12-18</p>
+        <p><strong>Vanguard Total Stock Market Index Fund / ETF Shares</strong><br><span class="hash">0000036405 / S000002848 / C000007808</span></p>
+        <p>The sources disagree on lifecycle or a required attribute.</p>
+        <p><strong>Vendor Operations</strong> · Request an effective-date and field-level confirmation from both feeds.</p>
+        <p><a href="https://www.sec.gov/Archives/edgar/data/36405/000003640526000229/0000036405-26-000229-index-headers.html">SEC filing and share-class identifiers</a></p>
+        <div class="feeds"><div><h3>feed-a</h3><dl><dt>Observed on</dt><dd>2026-12-18</dd><dt>registrant cik</dt><dd>0000036405</dd><dt>series id</dt><dd>S000002848</dd><dt>class id</dt><dd>C000007808</dd><dt>ticker</dt><dd>VTI</dd><dt>Lifecycle</dt><dd>active</dd><dt>expense bps</dt><dd>14</dd></dl></div><div><h3>feed-b</h3><dl><dt>Observed on</dt><dd>2026-12-18</dd><dt>registrant cik</dt><dd>0000036405</dd><dt>series id</dt><dd>S000002848</dd><dt>class id</dt><dd>C000007808</dd><dt>ticker</dt><dd>VTI</dd><dt>Lifecycle</dt><dd>active</dd><dt>expense bps</dt><dd>32</dd></dl></div></div>
+        <p class="muted">Release decision · evaluation hold</p>
+        <p class="hash">Evidence SHA-256 · 5f5c83c19e333cb2e5776aef0657340d3c70915b5a7bbc356026fdb0f027b5a4</p>
+      </div>
+    </details>
+    <details data-status="review">
+      <summary><span>Bond ETF feed missed the freshness window</span><b class="review">Needs evidence</b></summary>
+      <div class="detail">
+        <p class="muted">ETF · UMA ·
+          Update · effective 2026-12-18</p>
+        <p><strong>Vanguard Total Bond Market Index Fund / ETF Shares</strong><br><span class="hash">0000794105 / S000002564 / C000046844</span></p>
+        <p>At least one observation is older than the configured freshness window.</p>
+        <p><strong>Vendor Operations</strong> · Request a fresh snapshot and replay the same proposal.</p>
+        <p><a href="https://www.sec.gov/Archives/edgar/data/794105/000079410526000276/0000794105-26-000276-index.html">SEC filing and share-class identifiers</a></p>
+        <div class="feeds"><div><h3>feed-a</h3><dl><dt>Observed on</dt><dd>2026-12-18</dd><dt>registrant cik</dt><dd>0000794105</dd><dt>series id</dt><dd>S000002564</dd><dt>class id</dt><dd>C000046844</dd><dt>ticker</dt><dd>BND</dd><dt>Lifecycle</dt><dd>active</dd><dt>expense bps</dt><dd>19</dd></dl></div><div><h3>feed-b</h3><dl><dt>Observed on</dt><dd>2026-12-12</dd><dt>registrant cik</dt><dd>0000794105</dd><dt>series id</dt><dd>S000002564</dd><dt>class id</dt><dd>C000046844</dd><dt>ticker</dt><dd>BND</dd><dt>Lifecycle</dt><dd>active</dd><dt>expense bps</dt><dd>19</dd></dl></div></div>
+        <p class="muted">Release decision · evaluation hold</p>
+        <p class="hash">Evidence SHA-256 · e822536380b70e06b9a959a1bae5c3bbae33c59382bef02b8864e75fd530ea6a</p>
+      </div>
+    </details>
+    <details data-status="ready">
+      <summary><span>Remove a retiring test shelf entry</span><b class="ready">Ready for review</b></summary>
+      <div class="detail">
+        <p class="muted">Mutual fund · PMA ·
+          Remove · effective 2026-12-18</p>
+        <p><strong>Vanguard Total Bond Market Index Fund / Admiral Shares</strong><br><span class="hash">0000794105 / S000002564 / C000007063</span></p>
+        <p>Both sources support the requested change. A second person must approve release.</p>
+        <p><strong>Release Reviewer</strong> · Check the evidence version and record a second-person decision.</p>
+        <p><a href="https://www.sec.gov/Archives/edgar/data/794105/000079410526000276/0000794105-26-000276-index.html">SEC filing and share-class identifiers</a></p>
+        <div class="feeds"><div><h3>feed-a</h3><dl><dt>Observed on</dt><dd>2026-12-18</dd><dt>registrant cik</dt><dd>0000794105</dd><dt>series id</dt><dd>S000002564</dd><dt>class id</dt><dd>C000007063</dd><dt>ticker</dt><dd>VBTLX</dd><dt>Lifecycle</dt><dd>retired</dd><dt>expense bps</dt><dd>23</dd></dl></div><div><h3>feed-b</h3><dl><dt>Observed on</dt><dd>2026-12-18</dd><dt>registrant cik</dt><dd>0000794105</dd><dt>series id</dt><dd>S000002564</dd><dt>class id</dt><dd>C000007063</dd><dt>ticker</dt><dd>VBTLX</dd><dt>Lifecycle</dt><dd>retired</dd><dt>expense bps</dt><dd>23</dd></dl></div></div>
+        <p class="muted">Release decision · published</p>
+        <p class="hash">Evidence SHA-256 · 89d35c5b294eeb5981adbb4bc7c25d749e4b861a39bce1c64ecb21e8d84ddee3</p>
+      </div>
+    </details>
+    <details data-status="review">
+      <summary><span>Only one vendor sends the profile</span><b class="review">Needs evidence</b></summary>
+      <div class="detail">
+        <p class="muted">Mutual fund · UMA ·
+          Add · effective 2026-12-18</p>
+        <p><strong>Vanguard Total Stock Market Index Fund / Investor Shares</strong><br><span class="hash">0000036405 / S000002848 / C000007805</span></p>
+        <p>The release requires exactly one observation from each configured source.</p>
+        <p><strong>Vendor Operations</strong> · Request the missing feed row and replay the proposal.</p>
+        <p><a href="https://www.sec.gov/Archives/edgar/data/36405/000003640526000229/0000036405-26-000229-index-headers.html">SEC filing and share-class identifiers</a></p>
+        <div class="feeds"><div><h3>feed-a</h3><dl><dt>Observed on</dt><dd>2026-12-18</dd><dt>registrant cik</dt><dd>0000036405</dd><dt>series id</dt><dd>S000002848</dd><dt>class id</dt><dd>C000007805</dd><dt>ticker</dt><dd>VTSMX</dd><dt>Lifecycle</dt><dd>active</dd><dt>expense bps</dt><dd>27</dd></dl></div></div>
+        <p class="muted">Release decision · evaluation hold</p>
+        <p class="hash">Evidence SHA-256 · aae02805b4095e40a61ad74e036812b940efd0dac70b058a5fc90d7b0120a047</p>
+      </div>
+    </details>
+    <details data-status="blocked">
+      <summary><span>Duplicate delivery from one vendor</span><b class="blocked">Blocked</b></summary>
+      <div class="detail">
+        <p class="muted">Mutual fund · UMA ·
+          Add · effective 2026-12-18</p>
+        <p><strong>Vanguard 500 Index Fund / Institutional Select Shares</strong><br><span class="hash">0000036405 / S000002839 / C000170274</span></p>
+        <p>A configured source supplied more than one observation for this change.</p>
+        <p><strong>Vendor Operations</strong> · Ask the source to identify the authoritative row and resend.</p>
+        <p><a href="https://www.sec.gov/Archives/edgar/data/36405/000003640526000229/0000036405-26-000229-index-headers.html">SEC filing and share-class identifiers</a></p>
+        <div class="feeds"><div><h3>feed-a</h3><dl><dt>Observed on</dt><dd>2026-12-18</dd><dt>registrant cik</dt><dd>0000036405</dd><dt>series id</dt><dd>S000002839</dd><dt>class id</dt><dd>C000170274</dd><dt>ticker</dt><dd>VFFSX</dd><dt>Lifecycle</dt><dd>active</dd><dt>expense bps</dt><dd>16</dd></dl></div><div><h3>feed-b</h3><dl><dt>Observed on</dt><dd>2026-12-18</dd><dt>registrant cik</dt><dd>0000036405</dd><dt>series id</dt><dd>S000002839</dd><dt>class id</dt><dd>C000170274</dd><dt>ticker</dt><dd>VFFSX</dd><dt>Lifecycle</dt><dd>active</dd><dt>expense bps</dt><dd>16</dd></dl></div><div><h3>feed-b</h3><dl><dt>Observed on</dt><dd>2026-12-18</dd><dt>registrant cik</dt><dd>0000036405</dd><dt>series id</dt><dd>S000002839</dd><dt>class id</dt><dd>C000170274</dd><dt>ticker</dt><dd>VFFSX</dd><dt>Lifecycle</dt><dd>active</dd><dt>expense bps</dt><dd>16</dd></dl></div></div>
+        <p class="muted">Release decision · evaluation hold</p>
+        <p class="hash">Evidence SHA-256 · 2c80d80e24cf11568ed751eff0ea34f0645b48fd9dfaf3c25b43f274d793b663</p>
+      </div>
+    </details>
+    <details data-status="blocked">
+      <summary><span>Ticker and class agree but registrant does not</span><b class="blocked">Blocked</b></summary>
+      <div class="detail">
+        <p class="muted">Mutual fund · UMA ·
+          Add · effective 2026-12-18</p>
+        <p><strong>Vanguard 500 Index Fund / Investor Shares</strong><br><span class="hash">0000036405 / S000002839 / C000007773</span></p>
+        <p>A source supplied a different immutable fund or share-class identity.</p>
+        <p><strong>Reference Data</strong> · Ask for the registrant, series and class identifiers before reopening this item.</p>
+        <p><a href="https://www.sec.gov/Archives/edgar/data/36405/000003640526000229/0000036405-26-000229-index-headers.html">SEC filing and share-class identifiers</a></p>
+        <div class="feeds"><div><h3>feed-a</h3><dl><dt>Observed on</dt><dd>2026-12-18</dd><dt>registrant cik</dt><dd>0000036405</dd><dt>series id</dt><dd>S000002839</dd><dt>class id</dt><dd>C000007773</dd><dt>ticker</dt><dd>VFINX</dd><dt>Lifecycle</dt><dd>active</dd><dt>expense bps</dt><dd>18</dd></dl></div><div><h3>feed-b</h3><dl><dt>Observed on</dt><dd>2026-12-18</dd><dt>registrant cik</dt><dd>0000794105</dd><dt>series id</dt><dd>S000002839</dd><dt>class id</dt><dd>C000007773</dd><dt>ticker</dt><dd>VFINX</dd><dt>Lifecycle</dt><dd>active</dd><dt>expense bps</dt><dd>18</dd></dl></div></div>
+        <p class="muted">Release decision · evaluation hold</p>
+        <p class="hash">Evidence SHA-256 · 0f20a2137b1b0c81f2f3caf7d476736b1621a7269deb707518c14b0f0818b1f1</p>
+      </div>
+    </details>
+    <details data-status="deferred">
+      <summary><span>Bond fund update has a future effective date</span><b class="deferred">Deferred</b></summary>
+      <div class="detail">
+        <p class="muted">Mutual fund · PMA ·
+          Update · effective 2026-12-22</p>
+        <p><strong>Vanguard Total Bond Market Index Fund / Institutional Shares</strong><br><span class="hash">0000794105 / S000002564 / C000007064</span></p>
+        <p>The proposed effective date has not arrived.</p>
+        <p><strong>Product Operations</strong> · Queue the same proposal for a cut on or after its effective date.</p>
+        <p><a href="https://www.sec.gov/Archives/edgar/data/794105/000079410526000276/0000794105-26-000276-index.html">SEC filing and share-class identifiers</a></p>
+        <div class="feeds"><div><h3>feed-a</h3><dl><dt>Observed on</dt><dd>2026-12-18</dd><dt>registrant cik</dt><dd>0000794105</dd><dt>series id</dt><dd>S000002564</dd><dt>class id</dt><dd>C000007064</dd><dt>ticker</dt><dd>VBTIX</dd><dt>Lifecycle</dt><dd>active</dd><dt>expense bps</dt><dd>29</dd></dl></div><div><h3>feed-b</h3><dl><dt>Observed on</dt><dd>2026-12-18</dd><dt>registrant cik</dt><dd>0000794105</dd><dt>series id</dt><dd>S000002564</dd><dt>class id</dt><dd>C000007064</dd><dt>ticker</dt><dd>VBTIX</dd><dt>Lifecycle</dt><dd>active</dd><dt>expense bps</dt><dd>29</dd></dl></div></div>
+        <p class="muted">Release decision · evaluation hold</p>
+        <p class="hash">Evidence SHA-256 · f72801c79fb9308218628abd91f1e4aa48acaf9890b97a997fe54ed7f4068cba</p>
+      </div>
+    </details>
+    <details data-status="ready">
+      <summary><span>Add a fictional closed-end fund</span><b class="ready">Ready for review</b></summary>
+      <div class="detail">
+        <p class="muted">Closed-end fund · UMA ·
+          Add · effective 2026-12-18</p>
+        <p><strong>Add a fictional closed-end fund</strong><br><span class="hash">DEMO-CEF-1</span></p>
+        <p>Both sources support the requested change. A second person must approve release.</p>
+        <p><strong>Release Reviewer</strong> · Check the evidence version and record a second-person decision.</p>
+        
+        <div class="feeds"><div><h3>feed-a</h3><dl><dt>Observed on</dt><dd>2026-12-18</dd><dt>product key</dt><dd>DEMO-CEF-1</dd><dt>ticker</dt><dd>DEMO-CEF-1</dd><dt>Lifecycle</dt><dd>active</dd><dt>expense bps</dt><dd>64</dd></dl></div><div><h3>feed-b</h3><dl><dt>Observed on</dt><dd>2026-12-18</dd><dt>product key</dt><dd>DEMO-CEF-1</dd><dt>ticker</dt><dd>DEMO-CEF-1</dd><dt>Lifecycle</dt><dd>active</dd><dt>expense bps</dt><dd>64</dd></dl></div></div>
+        <p class="muted">Release decision · published</p>
+        <p class="hash">Evidence SHA-256 · 4c27f38d77eda79bb63bfaf7f8b8e75d7ef3c0926bed083aca3317e50e4f5dd1</p>
+      </div>
+    </details>
+    <details data-status="blocked">
+      <summary><span>Closed-end fund requested for the wrong program</span><b class="blocked">Blocked</b></summary>
+      <div class="detail">
+        <p class="muted">Closed-end fund · PMA ·
+          Add · effective 2026-12-18</p>
+        <p><strong>Closed-end fund requested for the wrong program</strong><br><span class="hash">DEMO-CEF-2</span></p>
+        <p>The catalog policy does not allow this product in the requested program.</p>
+        <p><strong>Advisory Product</strong> · Confirm the eligible program with the advisory product owner.</p>
+        
+        <div class="feeds"><div><h3>feed-a</h3><dl><dt>Observed on</dt><dd>2026-12-18</dd><dt>product key</dt><dd>DEMO-CEF-2</dd><dt>ticker</dt><dd>DEMO-CEF-2</dd><dt>Lifecycle</dt><dd>active</dd><dt>expense bps</dt><dd>62</dd></dl></div><div><h3>feed-b</h3><dl><dt>Observed on</dt><dd>2026-12-18</dd><dt>product key</dt><dd>DEMO-CEF-2</dd><dt>ticker</dt><dd>DEMO-CEF-2</dd><dt>Lifecycle</dt><dd>active</dd><dt>expense bps</dt><dd>62</dd></dl></div></div>
+        <p class="muted">Release decision · evaluation hold</p>
+        <p class="hash">Evidence SHA-256 · f7c5d91b0f5a0fd696acd7f1c25063a4dc3c0e039a9a3bb85e2750d005bbc14c</p>
+      </div>
+    </details>
+    <details data-status="blocked">
+      <summary><span>Market-linked note is missing a maturity</span><b class="blocked">Blocked</b></summary>
+      <div class="detail">
+        <p class="muted">Market-linked investment · Brokerage ·
+          Add · effective 2026-12-18</p>
+        <p><strong>Market-linked note is missing a maturity</strong><br><span class="hash">DEMO-MLI-1</span></p>
+        <p>A source is missing a required field or supplies an invalid value.</p>
+        <p><strong>Vendor Operations</strong> · Request the required attribute using the product-type field list.</p>
+        
+        <div class="feeds"><div><h3>feed-a</h3><dl><dt>Observed on</dt><dd>2026-12-18</dd><dt>product key</dt><dd>DEMO-MLI-1</dd><dt>ticker</dt><dd>DEMO-MLI-1</dd><dt>Lifecycle</dt><dd>active</dd><dt>terms id</dt><dd>terms-fixture-1</dd><dt>maturity on</dt><dd>2029-03-18</dd></dl></div><div><h3>feed-b</h3><dl><dt>Observed on</dt><dd>2026-12-18</dd><dt>product key</dt><dd>DEMO-MLI-1</dd><dt>ticker</dt><dd>DEMO-MLI-1</dd><dt>Lifecycle</dt><dd>active</dd><dt>terms id</dt><dd>terms-fixture-1</dd></dl></div></div>
+        <p class="muted">Release decision · evaluation hold</p>
+        <p class="hash">Evidence SHA-256 · 5389dc4f31a452045db034d95480434bcf85d4f1fe2e89be18bb52d1850ed0bf</p>
+      </div>
+    </details>
+    <details data-status="ready">
+      <summary><span>Review a complete fictional note profile</span><b class="ready">Ready for review</b></summary>
+      <div class="detail">
+        <p class="muted">Market-linked investment · Brokerage ·
+          Add · effective 2026-12-18</p>
+        <p><strong>Review a complete fictional note profile</strong><br><span class="hash">DEMO-MLI-2</span></p>
+        <p>Both sources support the requested change. A second person must approve release.</p>
+        <p><strong>Release Reviewer</strong> · Check the evidence version and record a second-person decision.</p>
+        
+        <div class="feeds"><div><h3>feed-a</h3><dl><dt>Observed on</dt><dd>2026-12-18</dd><dt>product key</dt><dd>DEMO-MLI-2</dd><dt>ticker</dt><dd>DEMO-MLI-2</dd><dt>Lifecycle</dt><dd>active</dd><dt>terms id</dt><dd>terms-fixture-2</dd><dt>maturity on</dt><dd>2029-12-18</dd></dl></div><div><h3>feed-b</h3><dl><dt>Observed on</dt><dd>2026-12-18</dd><dt>product key</dt><dd>DEMO-MLI-2</dd><dt>ticker</dt><dd>DEMO-MLI-2</dd><dt>Lifecycle</dt><dd>active</dd><dt>terms id</dt><dd>terms-fixture-2</dd><dt>maturity on</dt><dd>2029-12-18</dd></dl></div></div>
+        <p class="muted">Release decision · independent reviewer required</p>
+        <p class="hash">Evidence SHA-256 · 5290fb6088386599a1f3d90f9741a06fee97d7a733e90093cb98a5594318c623</p>
+      </div>
+    </details>
+    <details data-status="ready">
+      <summary><span>Approve a fictional retirement product listing</span><b class="ready">Ready for review</b></summary>
+      <div class="detail">
+        <p class="muted">Retirement product · Retirement ·
+          Add · effective 2026-12-18</p>
+        <p><strong>Approve a fictional retirement product listing</strong><br><span class="hash">DEMO-RET-1</span></p>
+        <p>Both sources support the requested change. A second person must approve release.</p>
+        <p><strong>Release Reviewer</strong> · Check the evidence version and record a second-person decision.</p>
+        
+        <div class="feeds"><div><h3>feed-a</h3><dl><dt>Observed on</dt><dd>2026-12-18</dd><dt>product key</dt><dd>DEMO-RET-1</dd><dt>ticker</dt><dd>DEMO-RET-1</dd><dt>Lifecycle</dt><dd>active</dd><dt>plan code</dt><dd>fixture-plan-1</dd><dt>expense bps</dt><dd>28</dd></dl></div><div><h3>feed-b</h3><dl><dt>Observed on</dt><dd>2026-12-18</dd><dt>product key</dt><dd>DEMO-RET-1</dd><dt>ticker</dt><dd>DEMO-RET-1</dd><dt>Lifecycle</dt><dd>active</dd><dt>plan code</dt><dd>fixture-plan-1</dd><dt>expense bps</dt><dd>28</dd></dl></div></div>
+        <p class="muted">Release decision · published</p>
+        <p class="hash">Evidence SHA-256 · 3a4899bafcf5191882625078e5b1ce2d9ddf25b4ebdcf57e5bc39279c6bc7ee2</p>
+      </div>
+    </details>
+    <details data-status="blocked">
+      <summary><span>Retirement removal disagrees with lifecycle evidence</span><b class="blocked">Blocked</b></summary>
+      <div class="detail">
+        <p class="muted">Retirement product · Retirement ·
+          Remove · effective 2026-12-18</p>
+        <p><strong>Retirement removal disagrees with lifecycle evidence</strong><br><span class="hash">DEMO-RET-2</span></p>
+        <p>The existing listing or source lifecycle does not support this action.</p>
+        <p><strong>Advisory Product</strong> · Check the announced effective date and the shelf record with Product Operations.</p>
+        
+        <div class="feeds"><div><h3>feed-a</h3><dl><dt>Observed on</dt><dd>2026-12-18</dd><dt>product key</dt><dd>DEMO-RET-2</dd><dt>ticker</dt><dd>DEMO-RET-2</dd><dt>Lifecycle</dt><dd>active</dd><dt>plan code</dt><dd>fixture-plan-2</dd><dt>expense bps</dt><dd>27</dd></dl></div><div><h3>feed-b</h3><dl><dt>Observed on</dt><dd>2026-12-18</dd><dt>product key</dt><dd>DEMO-RET-2</dd><dt>ticker</dt><dd>DEMO-RET-2</dd><dt>Lifecycle</dt><dd>active</dd><dt>plan code</dt><dd>fixture-plan-2</dd><dt>expense bps</dt><dd>27</dd></dl></div></div>
+        <p class="muted">Release decision · evaluation hold</p>
+        <p class="hash">Evidence SHA-256 · 1dbe881fbb66d8c12837b31167829f9685514cf7ce2d9b01a1914551c1a7aea9</p>
+      </div>
+    </details>
+    <details data-status="blocked">
+      <summary><span>Managed-account strategy has future-dated evidence</span><b class="blocked">Blocked</b></summary>
+      <div class="detail">
+        <p class="muted">Managed strategy · PMA ·
+          Update · effective 2026-12-18</p>
+        <p><strong>Managed-account strategy has future-dated evidence</strong><br><span class="hash">DEMO-STRAT-1</span></p>
+        <p>A source observation is dated after the release cut.</p>
+        <p><strong>Vendor Operations</strong> · Check the source cutoff and recover a snapshot valid at this cut.</p>
+        
+        <div class="feeds"><div><h3>feed-a</h3><dl><dt>Observed on</dt><dd>2026-12-18</dd><dt>product key</dt><dd>DEMO-STRAT-1</dd><dt>ticker</dt><dd>DEMO-STRAT-1</dd><dt>Lifecycle</dt><dd>active</dd><dt>manager code</dt><dd>fixture-manager-1</dd><dt>benchmark</dt><dd>fixture-index-1</dd></dl></div><div><h3>feed-b</h3><dl><dt>Observed on</dt><dd>2026-12-19</dd><dt>product key</dt><dd>DEMO-STRAT-1</dd><dt>ticker</dt><dd>DEMO-STRAT-1</dd><dt>Lifecycle</dt><dd>active</dd><dt>manager code</dt><dd>fixture-manager-1</dd><dt>benchmark</dt><dd>fixture-index-1</dd></dl></div></div>
+        <p class="muted">Release decision · evaluation hold</p>
+        <p class="hash">Evidence SHA-256 · 73d30253b725e12c92a45b52bea5bde2586754893ce750fb4e736857eb1314f8</p>
+      </div>
+    </details>
+    <details data-status="ready">
+      <summary><span>Managed-account strategy agrees across both feeds</span><b class="ready">Ready for review</b></summary>
+      <div class="detail">
+        <p class="muted">Managed strategy · UMA ·
+          Update · effective 2026-12-18</p>
+        <p><strong>Managed-account strategy agrees across both feeds</strong><br><span class="hash">DEMO-STRAT-2</span></p>
+        <p>Both sources support the requested change. A second person must approve release.</p>
+        <p><strong>Release Reviewer</strong> · Check the evidence version and record a second-person decision.</p>
+        
+        <div class="feeds"><div><h3>feed-a</h3><dl><dt>Observed on</dt><dd>2026-12-18</dd><dt>product key</dt><dd>DEMO-STRAT-2</dd><dt>ticker</dt><dd>DEMO-STRAT-2</dd><dt>Lifecycle</dt><dd>active</dd><dt>manager code</dt><dd>fixture-manager-2</dd><dt>benchmark</dt><dd>fixture-index-2</dd></dl></div><div><h3>feed-b</h3><dl><dt>Observed on</dt><dd>2026-12-18</dd><dt>product key</dt><dd>DEMO-STRAT-2</dd><dt>ticker</dt><dd>DEMO-STRAT-2</dd><dt>Lifecycle</dt><dd>active</dd><dt>manager code</dt><dd>fixture-manager-2</dd><dt>benchmark</dt><dd>fixture-index-2</dd></dl></div></div>
+        <p class="muted">Release decision · approval evidence changed</p>
+        <p class="hash">Evidence SHA-256 · 319b2ecac828a7f6b58de0e577e97e88590a123ec840d561256b849ebb6a43eb</p>
+      </div>
+    </details></div>
+    <p class="muted">Fund identities come from public SEC filings. Vendor observations, fees, lifecycle, program rules and approvals are fixtures. <a href="https://github.com/guhanp09/investment-reference-data-review">Source, tests and decision memo</a></p>
+  </main>
+  <script>
+    const filter = document.getElementById("filter");
+    const proposals = [...document.querySelectorAll("#changes details")];
+    filter.addEventListener("change", () => {
+      for (const proposal of proposals) {
+        proposal.hidden = filter.value !== "all" && proposal.dataset.status !== filter.value;
+      }
+    });
+  </script>
+</body>
+</html>
