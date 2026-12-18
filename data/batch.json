@@ -1,0 +1,981 @@
+{
+  "cut": "2026-12-18",
+  "max_age_days": 3,
+  "sources": [
+    "feed-a",
+    "feed-b"
+  ],
+  "catalog": {
+    "VOO": {
+      "name": "Vanguard 500 Index Fund / ETF Shares",
+      "product_type": "ETF",
+      "identity": {
+        "registrant_cik": "0000036405",
+        "series_id": "S000002839",
+        "class_id": "C000092055",
+        "ticker": "VOO"
+      },
+      "identity_source": "https://www.sec.gov/Archives/edgar/data/36405/000003640526000229/0000036405-26-000229-index-headers.html",
+      "eligible_programs": [
+        "UMA",
+        "PMA"
+      ],
+      "listed_programs": []
+    },
+    "VFIAX": {
+      "name": "Vanguard 500 Index Fund / Admiral Shares",
+      "product_type": "Mutual fund",
+      "identity": {
+        "registrant_cik": "0000036405",
+        "series_id": "S000002839",
+        "class_id": "C000007774",
+        "ticker": "VFIAX"
+      },
+      "identity_source": "https://www.sec.gov/Archives/edgar/data/36405/000003640526000229/0000036405-26-000229-index-headers.html",
+      "eligible_programs": [
+        "UMA",
+        "PMA"
+      ],
+      "listed_programs": [
+        "PMA"
+      ]
+    },
+    "VTSAX": {
+      "name": "Vanguard Total Stock Market Index Fund / Admiral Shares",
+      "product_type": "Mutual fund",
+      "identity": {
+        "registrant_cik": "0000036405",
+        "series_id": "S000002848",
+        "class_id": "C000007806",
+        "ticker": "VTSAX"
+      },
+      "identity_source": "https://www.sec.gov/Archives/edgar/data/36405/000003640526000229/0000036405-26-000229-index-headers.html",
+      "eligible_programs": [
+        "UMA",
+        "PMA"
+      ],
+      "listed_programs": [
+        "UMA"
+      ]
+    },
+    "VTI": {
+      "name": "Vanguard Total Stock Market Index Fund / ETF Shares",
+      "product_type": "ETF",
+      "identity": {
+        "registrant_cik": "0000036405",
+        "series_id": "S000002848",
+        "class_id": "C000007808",
+        "ticker": "VTI"
+      },
+      "identity_source": "https://www.sec.gov/Archives/edgar/data/36405/000003640526000229/0000036405-26-000229-index-headers.html",
+      "eligible_programs": [
+        "UMA",
+        "PMA"
+      ],
+      "listed_programs": [
+        "UMA"
+      ]
+    },
+    "BND": {
+      "name": "Vanguard Total Bond Market Index Fund / ETF Shares",
+      "product_type": "ETF",
+      "identity": {
+        "registrant_cik": "0000794105",
+        "series_id": "S000002564",
+        "class_id": "C000046844",
+        "ticker": "BND"
+      },
+      "identity_source": "https://www.sec.gov/Archives/edgar/data/794105/000079410526000276/0000794105-26-000276-index.html",
+      "eligible_programs": [
+        "UMA",
+        "PMA"
+      ],
+      "listed_programs": [
+        "UMA"
+      ]
+    },
+    "VBTLX": {
+      "name": "Vanguard Total Bond Market Index Fund / Admiral Shares",
+      "product_type": "Mutual fund",
+      "identity": {
+        "registrant_cik": "0000794105",
+        "series_id": "S000002564",
+        "class_id": "C000007063",
+        "ticker": "VBTLX"
+      },
+      "identity_source": "https://www.sec.gov/Archives/edgar/data/794105/000079410526000276/0000794105-26-000276-index.html",
+      "eligible_programs": [
+        "UMA",
+        "PMA"
+      ],
+      "listed_programs": [
+        "PMA"
+      ]
+    },
+    "VTSMX": {
+      "name": "Vanguard Total Stock Market Index Fund / Investor Shares",
+      "product_type": "Mutual fund",
+      "identity": {
+        "registrant_cik": "0000036405",
+        "series_id": "S000002848",
+        "class_id": "C000007805",
+        "ticker": "VTSMX"
+      },
+      "identity_source": "https://www.sec.gov/Archives/edgar/data/36405/000003640526000229/0000036405-26-000229-index-headers.html",
+      "eligible_programs": [
+        "UMA",
+        "PMA"
+      ],
+      "listed_programs": []
+    },
+    "VFFSX": {
+      "name": "Vanguard 500 Index Fund / Institutional Select Shares",
+      "product_type": "Mutual fund",
+      "identity": {
+        "registrant_cik": "0000036405",
+        "series_id": "S000002839",
+        "class_id": "C000170274",
+        "ticker": "VFFSX"
+      },
+      "identity_source": "https://www.sec.gov/Archives/edgar/data/36405/000003640526000229/0000036405-26-000229-index-headers.html",
+      "eligible_programs": [
+        "UMA",
+        "PMA"
+      ],
+      "listed_programs": []
+    },
+    "VFINX": {
+      "name": "Vanguard 500 Index Fund / Investor Shares",
+      "product_type": "Mutual fund",
+      "identity": {
+        "registrant_cik": "0000036405",
+        "series_id": "S000002839",
+        "class_id": "C000007773",
+        "ticker": "VFINX"
+      },
+      "identity_source": "https://www.sec.gov/Archives/edgar/data/36405/000003640526000229/0000036405-26-000229-index-headers.html",
+      "eligible_programs": [
+        "UMA",
+        "PMA"
+      ],
+      "listed_programs": []
+    },
+    "VBTIX": {
+      "name": "Vanguard Total Bond Market Index Fund / Institutional Shares",
+      "product_type": "Mutual fund",
+      "identity": {
+        "registrant_cik": "0000794105",
+        "series_id": "S000002564",
+        "class_id": "C000007064",
+        "ticker": "VBTIX"
+      },
+      "identity_source": "https://www.sec.gov/Archives/edgar/data/794105/000079410526000276/0000794105-26-000276-index.html",
+      "eligible_programs": [
+        "UMA",
+        "PMA"
+      ],
+      "listed_programs": [
+        "PMA"
+      ]
+    },
+    "DEMO-CEF-1": {
+      "name": "Add a fictional closed-end fund",
+      "product_type": "Closed-end fund",
+      "identity": {
+        "product_key": "DEMO-CEF-1",
+        "ticker": "DEMO-CEF-1"
+      },
+      "identity_source": "synthetic catalog",
+      "eligible_programs": [
+        "UMA"
+      ],
+      "listed_programs": []
+    },
+    "DEMO-CEF-2": {
+      "name": "Closed-end fund requested for the wrong program",
+      "product_type": "Closed-end fund",
+      "identity": {
+        "product_key": "DEMO-CEF-2",
+        "ticker": "DEMO-CEF-2"
+      },
+      "identity_source": "synthetic catalog",
+      "eligible_programs": [
+        "UMA"
+      ],
+      "listed_programs": []
+    },
+    "DEMO-MLI-1": {
+      "name": "Market-linked note is missing a maturity",
+      "product_type": "Market-linked investment",
+      "identity": {
+        "product_key": "DEMO-MLI-1",
+        "ticker": "DEMO-MLI-1"
+      },
+      "identity_source": "synthetic catalog",
+      "eligible_programs": [
+        "Brokerage",
+        "UMA"
+      ],
+      "listed_programs": []
+    },
+    "DEMO-MLI-2": {
+      "name": "Review a complete fictional note profile",
+      "product_type": "Market-linked investment",
+      "identity": {
+        "product_key": "DEMO-MLI-2",
+        "ticker": "DEMO-MLI-2"
+      },
+      "identity_source": "synthetic catalog",
+      "eligible_programs": [
+        "Brokerage",
+        "UMA"
+      ],
+      "listed_programs": []
+    },
+    "DEMO-RET-1": {
+      "name": "Approve a fictional retirement product listing",
+      "product_type": "Retirement product",
+      "identity": {
+        "product_key": "DEMO-RET-1",
+        "ticker": "DEMO-RET-1"
+      },
+      "identity_source": "synthetic catalog",
+      "eligible_programs": [
+        "Retirement"
+      ],
+      "listed_programs": []
+    },
+    "DEMO-RET-2": {
+      "name": "Retirement removal disagrees with lifecycle evidence",
+      "product_type": "Retirement product",
+      "identity": {
+        "product_key": "DEMO-RET-2",
+        "ticker": "DEMO-RET-2"
+      },
+      "identity_source": "synthetic catalog",
+      "eligible_programs": [
+        "Retirement"
+      ],
+      "listed_programs": [
+        "Retirement"
+      ]
+    },
+    "DEMO-STRAT-1": {
+      "name": "Managed-account strategy has future-dated evidence",
+      "product_type": "Managed strategy",
+      "identity": {
+        "product_key": "DEMO-STRAT-1",
+        "ticker": "DEMO-STRAT-1"
+      },
+      "identity_source": "synthetic catalog",
+      "eligible_programs": [
+        "PMA",
+        "UMA"
+      ],
+      "listed_programs": [
+        "PMA"
+      ]
+    },
+    "DEMO-STRAT-2": {
+      "name": "Managed-account strategy agrees across both feeds",
+      "product_type": "Managed strategy",
+      "identity": {
+        "product_key": "DEMO-STRAT-2",
+        "ticker": "DEMO-STRAT-2"
+      },
+      "identity_source": "synthetic catalog",
+      "eligible_programs": [
+        "PMA",
+        "UMA"
+      ],
+      "listed_programs": [
+        "UMA"
+      ]
+    }
+  },
+  "proposals": [
+    {
+      "case_id": "01",
+      "profile_id": "VOO",
+      "title": "Confirm ETF listing",
+      "program": "UMA",
+      "action": "add",
+      "effective_on": "2026-12-18",
+      "maker": "catalog-maker"
+    },
+    {
+      "case_id": "02",
+      "profile_id": "VFIAX",
+      "title": "Refresh mutual-fund profile",
+      "program": "PMA",
+      "action": "update",
+      "effective_on": "2026-12-18",
+      "maker": "catalog-maker"
+    },
+    {
+      "case_id": "03",
+      "profile_id": "VTSAX",
+      "title": "Same ticker attached to a sibling share class",
+      "program": "UMA",
+      "action": "update",
+      "effective_on": "2026-12-18",
+      "maker": "catalog-maker"
+    },
+    {
+      "case_id": "04",
+      "profile_id": "VTI",
+      "title": "Expense ratios disagree",
+      "program": "UMA",
+      "action": "update",
+      "effective_on": "2026-12-18",
+      "maker": "catalog-maker"
+    },
+    {
+      "case_id": "05",
+      "profile_id": "BND",
+      "title": "Bond ETF feed missed the freshness window",
+      "program": "UMA",
+      "action": "update",
+      "effective_on": "2026-12-18",
+      "maker": "catalog-maker"
+    },
+    {
+      "case_id": "06",
+      "profile_id": "VBTLX",
+      "title": "Remove a retiring test shelf entry",
+      "program": "PMA",
+      "action": "remove",
+      "effective_on": "2026-12-18",
+      "maker": "catalog-maker"
+    },
+    {
+      "case_id": "07",
+      "profile_id": "VTSMX",
+      "title": "Only one vendor sends the profile",
+      "program": "UMA",
+      "action": "add",
+      "effective_on": "2026-12-18",
+      "maker": "catalog-maker"
+    },
+    {
+      "case_id": "08",
+      "profile_id": "VFFSX",
+      "title": "Duplicate delivery from one vendor",
+      "program": "UMA",
+      "action": "add",
+      "effective_on": "2026-12-18",
+      "maker": "catalog-maker"
+    },
+    {
+      "case_id": "09",
+      "profile_id": "VFINX",
+      "title": "Ticker and class agree but registrant does not",
+      "program": "UMA",
+      "action": "add",
+      "effective_on": "2026-12-18",
+      "maker": "catalog-maker"
+    },
+    {
+      "case_id": "10",
+      "profile_id": "VBTIX",
+      "title": "Bond fund update has a future effective date",
+      "program": "PMA",
+      "action": "update",
+      "effective_on": "2026-12-22",
+      "maker": "catalog-maker"
+    },
+    {
+      "case_id": "11",
+      "profile_id": "DEMO-CEF-1",
+      "title": "Add a fictional closed-end fund",
+      "program": "UMA",
+      "action": "add",
+      "effective_on": "2026-12-18",
+      "maker": "catalog-maker"
+    },
+    {
+      "case_id": "12",
+      "profile_id": "DEMO-CEF-2",
+      "title": "Closed-end fund requested for the wrong program",
+      "program": "PMA",
+      "action": "add",
+      "effective_on": "2026-12-18",
+      "maker": "catalog-maker"
+    },
+    {
+      "case_id": "13",
+      "profile_id": "DEMO-MLI-1",
+      "title": "Market-linked note is missing a maturity",
+      "program": "Brokerage",
+      "action": "add",
+      "effective_on": "2026-12-18",
+      "maker": "catalog-maker"
+    },
+    {
+      "case_id": "14",
+      "profile_id": "DEMO-MLI-2",
+      "title": "Review a complete fictional note profile",
+      "program": "Brokerage",
+      "action": "add",
+      "effective_on": "2026-12-18",
+      "maker": "catalog-maker"
+    },
+    {
+      "case_id": "15",
+      "profile_id": "DEMO-RET-1",
+      "title": "Approve a fictional retirement product listing",
+      "program": "Retirement",
+      "action": "add",
+      "effective_on": "2026-12-18",
+      "maker": "catalog-maker"
+    },
+    {
+      "case_id": "16",
+      "profile_id": "DEMO-RET-2",
+      "title": "Retirement removal disagrees with lifecycle evidence",
+      "program": "Retirement",
+      "action": "remove",
+      "effective_on": "2026-12-18",
+      "maker": "catalog-maker"
+    },
+    {
+      "case_id": "17",
+      "profile_id": "DEMO-STRAT-1",
+      "title": "Managed-account strategy has future-dated evidence",
+      "program": "PMA",
+      "action": "update",
+      "effective_on": "2026-12-18",
+      "maker": "catalog-maker"
+    },
+    {
+      "case_id": "18",
+      "profile_id": "DEMO-STRAT-2",
+      "title": "Managed-account strategy agrees across both feeds",
+      "program": "UMA",
+      "action": "update",
+      "effective_on": "2026-12-18",
+      "maker": "catalog-maker"
+    }
+  ],
+  "observations": {
+    "01": [
+      {
+        "source": "feed-a",
+        "observed_on": "2026-12-18",
+        "identity": {
+          "registrant_cik": "0000036405",
+          "series_id": "S000002839",
+          "class_id": "C000092055",
+          "ticker": "VOO"
+        },
+        "lifecycle": "active",
+        "attributes": {
+          "expense_bps": 17
+        }
+      },
+      {
+        "source": "feed-b",
+        "observed_on": "2026-12-18",
+        "identity": {
+          "registrant_cik": "0000036405",
+          "series_id": "S000002839",
+          "class_id": "C000092055",
+          "ticker": "VOO"
+        },
+        "lifecycle": "active",
+        "attributes": {
+          "expense_bps": 17
+        }
+      }
+    ],
+    "02": [
+      {
+        "source": "feed-a",
+        "observed_on": "2026-12-18",
+        "identity": {
+          "registrant_cik": "0000036405",
+          "series_id": "S000002839",
+          "class_id": "C000007774",
+          "ticker": "VFIAX"
+        },
+        "lifecycle": "active",
+        "attributes": {
+          "expense_bps": 22
+        }
+      },
+      {
+        "source": "feed-b",
+        "observed_on": "2026-12-18",
+        "identity": {
+          "registrant_cik": "0000036405",
+          "series_id": "S000002839",
+          "class_id": "C000007774",
+          "ticker": "VFIAX"
+        },
+        "lifecycle": "active",
+        "attributes": {
+          "expense_bps": 22
+        }
+      }
+    ],
+    "03": [
+      {
+        "source": "feed-a",
+        "observed_on": "2026-12-18",
+        "identity": {
+          "registrant_cik": "0000036405",
+          "series_id": "S000002848",
+          "class_id": "C000007806",
+          "ticker": "VTSAX"
+        },
+        "lifecycle": "active",
+        "attributes": {
+          "expense_bps": 21
+        }
+      },
+      {
+        "source": "feed-b",
+        "observed_on": "2026-12-18",
+        "identity": {
+          "registrant_cik": "0000036405",
+          "series_id": "S000002848",
+          "class_id": "C000007805",
+          "ticker": "VTSAX"
+        },
+        "lifecycle": "active",
+        "attributes": {
+          "expense_bps": 21
+        }
+      }
+    ],
+    "04": [
+      {
+        "source": "feed-a",
+        "observed_on": "2026-12-18",
+        "identity": {
+          "registrant_cik": "0000036405",
+          "series_id": "S000002848",
+          "class_id": "C000007808",
+          "ticker": "VTI"
+        },
+        "lifecycle": "active",
+        "attributes": {
+          "expense_bps": 14
+        }
+      },
+      {
+        "source": "feed-b",
+        "observed_on": "2026-12-18",
+        "identity": {
+          "registrant_cik": "0000036405",
+          "series_id": "S000002848",
+          "class_id": "C000007808",
+          "ticker": "VTI"
+        },
+        "lifecycle": "active",
+        "attributes": {
+          "expense_bps": 32
+        }
+      }
+    ],
+    "05": [
+      {
+        "source": "feed-a",
+        "observed_on": "2026-12-18",
+        "identity": {
+          "registrant_cik": "0000794105",
+          "series_id": "S000002564",
+          "class_id": "C000046844",
+          "ticker": "BND"
+        },
+        "lifecycle": "active",
+        "attributes": {
+          "expense_bps": 19
+        }
+      },
+      {
+        "source": "feed-b",
+        "observed_on": "2026-12-12",
+        "identity": {
+          "registrant_cik": "0000794105",
+          "series_id": "S000002564",
+          "class_id": "C000046844",
+          "ticker": "BND"
+        },
+        "lifecycle": "active",
+        "attributes": {
+          "expense_bps": 19
+        }
+      }
+    ],
+    "06": [
+      {
+        "source": "feed-a",
+        "observed_on": "2026-12-18",
+        "identity": {
+          "registrant_cik": "0000794105",
+          "series_id": "S000002564",
+          "class_id": "C000007063",
+          "ticker": "VBTLX"
+        },
+        "lifecycle": "retired",
+        "attributes": {
+          "expense_bps": 23
+        }
+      },
+      {
+        "source": "feed-b",
+        "observed_on": "2026-12-18",
+        "identity": {
+          "registrant_cik": "0000794105",
+          "series_id": "S000002564",
+          "class_id": "C000007063",
+          "ticker": "VBTLX"
+        },
+        "lifecycle": "retired",
+        "attributes": {
+          "expense_bps": 23
+        }
+      }
+    ],
+    "07": [
+      {
+        "source": "feed-a",
+        "observed_on": "2026-12-18",
+        "identity": {
+          "registrant_cik": "0000036405",
+          "series_id": "S000002848",
+          "class_id": "C000007805",
+          "ticker": "VTSMX"
+        },
+        "lifecycle": "active",
+        "attributes": {
+          "expense_bps": 27
+        }
+      }
+    ],
+    "08": [
+      {
+        "source": "feed-a",
+        "observed_on": "2026-12-18",
+        "identity": {
+          "registrant_cik": "0000036405",
+          "series_id": "S000002839",
+          "class_id": "C000170274",
+          "ticker": "VFFSX"
+        },
+        "lifecycle": "active",
+        "attributes": {
+          "expense_bps": 16
+        }
+      },
+      {
+        "source": "feed-b",
+        "observed_on": "2026-12-18",
+        "identity": {
+          "registrant_cik": "0000036405",
+          "series_id": "S000002839",
+          "class_id": "C000170274",
+          "ticker": "VFFSX"
+        },
+        "lifecycle": "active",
+        "attributes": {
+          "expense_bps": 16
+        }
+      },
+      {
+        "source": "feed-b",
+        "observed_on": "2026-12-18",
+        "identity": {
+          "registrant_cik": "0000036405",
+          "series_id": "S000002839",
+          "class_id": "C000170274",
+          "ticker": "VFFSX"
+        },
+        "lifecycle": "active",
+        "attributes": {
+          "expense_bps": 16
+        }
+      }
+    ],
+    "09": [
+      {
+        "source": "feed-a",
+        "observed_on": "2026-12-18",
+        "identity": {
+          "registrant_cik": "0000036405",
+          "series_id": "S000002839",
+          "class_id": "C000007773",
+          "ticker": "VFINX"
+        },
+        "lifecycle": "active",
+        "attributes": {
+          "expense_bps": 18
+        }
+      },
+      {
+        "source": "feed-b",
+        "observed_on": "2026-12-18",
+        "identity": {
+          "registrant_cik": "0000794105",
+          "series_id": "S000002839",
+          "class_id": "C000007773",
+          "ticker": "VFINX"
+        },
+        "lifecycle": "active",
+        "attributes": {
+          "expense_bps": 18
+        }
+      }
+    ],
+    "10": [
+      {
+        "source": "feed-a",
+        "observed_on": "2026-12-18",
+        "identity": {
+          "registrant_cik": "0000794105",
+          "series_id": "S000002564",
+          "class_id": "C000007064",
+          "ticker": "VBTIX"
+        },
+        "lifecycle": "active",
+        "attributes": {
+          "expense_bps": 29
+        }
+      },
+      {
+        "source": "feed-b",
+        "observed_on": "2026-12-18",
+        "identity": {
+          "registrant_cik": "0000794105",
+          "series_id": "S000002564",
+          "class_id": "C000007064",
+          "ticker": "VBTIX"
+        },
+        "lifecycle": "active",
+        "attributes": {
+          "expense_bps": 29
+        }
+      }
+    ],
+    "11": [
+      {
+        "source": "feed-a",
+        "observed_on": "2026-12-18",
+        "identity": {
+          "product_key": "DEMO-CEF-1",
+          "ticker": "DEMO-CEF-1"
+        },
+        "lifecycle": "active",
+        "attributes": {
+          "expense_bps": 64
+        }
+      },
+      {
+        "source": "feed-b",
+        "observed_on": "2026-12-18",
+        "identity": {
+          "product_key": "DEMO-CEF-1",
+          "ticker": "DEMO-CEF-1"
+        },
+        "lifecycle": "active",
+        "attributes": {
+          "expense_bps": 64
+        }
+      }
+    ],
+    "12": [
+      {
+        "source": "feed-a",
+        "observed_on": "2026-12-18",
+        "identity": {
+          "product_key": "DEMO-CEF-2",
+          "ticker": "DEMO-CEF-2"
+        },
+        "lifecycle": "active",
+        "attributes": {
+          "expense_bps": 62
+        }
+      },
+      {
+        "source": "feed-b",
+        "observed_on": "2026-12-18",
+        "identity": {
+          "product_key": "DEMO-CEF-2",
+          "ticker": "DEMO-CEF-2"
+        },
+        "lifecycle": "active",
+        "attributes": {
+          "expense_bps": 62
+        }
+      }
+    ],
+    "13": [
+      {
+        "source": "feed-a",
+        "observed_on": "2026-12-18",
+        "identity": {
+          "product_key": "DEMO-MLI-1",
+          "ticker": "DEMO-MLI-1"
+        },
+        "lifecycle": "active",
+        "attributes": {
+          "terms_id": "terms-fixture-1",
+          "maturity_on": "2029-03-18"
+        }
+      },
+      {
+        "source": "feed-b",
+        "observed_on": "2026-12-18",
+        "identity": {
+          "product_key": "DEMO-MLI-1",
+          "ticker": "DEMO-MLI-1"
+        },
+        "lifecycle": "active",
+        "attributes": {
+          "terms_id": "terms-fixture-1"
+        }
+      }
+    ],
+    "14": [
+      {
+        "source": "feed-a",
+        "observed_on": "2026-12-18",
+        "identity": {
+          "product_key": "DEMO-MLI-2",
+          "ticker": "DEMO-MLI-2"
+        },
+        "lifecycle": "active",
+        "attributes": {
+          "terms_id": "terms-fixture-2",
+          "maturity_on": "2029-12-18"
+        }
+      },
+      {
+        "source": "feed-b",
+        "observed_on": "2026-12-18",
+        "identity": {
+          "product_key": "DEMO-MLI-2",
+          "ticker": "DEMO-MLI-2"
+        },
+        "lifecycle": "active",
+        "attributes": {
+          "terms_id": "terms-fixture-2",
+          "maturity_on": "2029-12-18"
+        }
+      }
+    ],
+    "15": [
+      {
+        "source": "feed-a",
+        "observed_on": "2026-12-18",
+        "identity": {
+          "product_key": "DEMO-RET-1",
+          "ticker": "DEMO-RET-1"
+        },
+        "lifecycle": "active",
+        "attributes": {
+          "plan_code": "fixture-plan-1",
+          "expense_bps": 28
+        }
+      },
+      {
+        "source": "feed-b",
+        "observed_on": "2026-12-18",
+        "identity": {
+          "product_key": "DEMO-RET-1",
+          "ticker": "DEMO-RET-1"
+        },
+        "lifecycle": "active",
+        "attributes": {
+          "plan_code": "fixture-plan-1",
+          "expense_bps": 28
+        }
+      }
+    ],
+    "16": [
+      {
+        "source": "feed-a",
+        "observed_on": "2026-12-18",
+        "identity": {
+          "product_key": "DEMO-RET-2",
+          "ticker": "DEMO-RET-2"
+        },
+        "lifecycle": "active",
+        "attributes": {
+          "plan_code": "fixture-plan-2",
+          "expense_bps": 27
+        }
+      },
+      {
+        "source": "feed-b",
+        "observed_on": "2026-12-18",
+        "identity": {
+          "product_key": "DEMO-RET-2",
+          "ticker": "DEMO-RET-2"
+        },
+        "lifecycle": "active",
+        "attributes": {
+          "plan_code": "fixture-plan-2",
+          "expense_bps": 27
+        }
+      }
+    ],
+    "17": [
+      {
+        "source": "feed-a",
+        "observed_on": "2026-12-18",
+        "identity": {
+          "product_key": "DEMO-STRAT-1",
+          "ticker": "DEMO-STRAT-1"
+        },
+        "lifecycle": "active",
+        "attributes": {
+          "manager_code": "fixture-manager-1",
+          "benchmark": "fixture-index-1"
+        }
+      },
+      {
+        "source": "feed-b",
+        "observed_on": "2026-12-19",
+        "identity": {
+          "product_key": "DEMO-STRAT-1",
+          "ticker": "DEMO-STRAT-1"
+        },
+        "lifecycle": "active",
+        "attributes": {
+          "manager_code": "fixture-manager-1",
+          "benchmark": "fixture-index-1"
+        }
+      }
+    ],
+    "18": [
+      {
+        "source": "feed-a",
+        "observed_on": "2026-12-18",
+        "identity": {
+          "product_key": "DEMO-STRAT-2",
+          "ticker": "DEMO-STRAT-2"
+        },
+        "lifecycle": "active",
+        "attributes": {
+          "manager_code": "fixture-manager-2",
+          "benchmark": "fixture-index-2"
+        }
+      },
+      {
+        "source": "feed-b",
+        "observed_on": "2026-12-18",
+        "identity": {
+          "product_key": "DEMO-STRAT-2",
+          "ticker": "DEMO-STRAT-2"
+        },
+        "lifecycle": "active",
+        "attributes": {
+          "manager_code": "fixture-manager-2",
+          "benchmark": "fixture-index-2"
+        }
+      }
+    ]
+  }
+}

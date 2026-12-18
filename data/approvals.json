@@ -1,0 +1,37 @@
+[
+  {
+    "case_id": "01",
+    "reviewer": "catalog-checker",
+    "evidence_sha256": "04a93fbbf12cd0f82b71f5d8a6934a676825ba844fb9e4c92fcad3f0610a6209"
+  },
+  {
+    "case_id": "02",
+    "reviewer": "catalog-checker",
+    "evidence_sha256": "5bd3f0626fe21f2962db5c0e827ba0b60f08614e98b9f03258270ab48cc2ed02"
+  },
+  {
+    "case_id": "06",
+    "reviewer": "catalog-checker",
+    "evidence_sha256": "89d35c5b294eeb5981adbb4bc7c25d749e4b861a39bce1c64ecb21e8d84ddee3"
+  },
+  {
+    "case_id": "11",
+    "reviewer": "catalog-checker",
+    "evidence_sha256": "4c27f38d77eda79bb63bfaf7f8b8e75d7ef3c0926bed083aca3317e50e4f5dd1"
+  },
+  {
+    "case_id": "14",
+    "reviewer": "catalog-maker",
+    "evidence_sha256": "5290fb6088386599a1f3d90f9741a06fee97d7a733e90093cb98a5594318c623"
+  },
+  {
+    "case_id": "15",
+    "reviewer": "catalog-checker",
+    "evidence_sha256": "3a4899bafcf5191882625078e5b1ce2d9ddf25b4ebdcf57e5bc39279c6bc7ee2"
+  },
+  {
+    "case_id": "18",
+    "reviewer": "catalog-checker",
+    "evidence_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+  }
+]

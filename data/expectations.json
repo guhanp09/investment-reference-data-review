@@ -1,0 +1,20 @@
+{
+  "01": ["ready", "AGREES"],
+  "02": ["ready", "AGREES"],
+  "03": ["blocked", "IDENTITY_MISMATCH"],
+  "04": ["review", "FIELD_CONFLICT"],
+  "05": ["review", "STALE_FEED"],
+  "06": ["ready", "AGREES"],
+  "07": ["review", "MISSING_FEED"],
+  "08": ["blocked", "DUPLICATE_FEED"],
+  "09": ["blocked", "IDENTITY_MISMATCH"],
+  "10": ["deferred", "FUTURE_EFFECTIVE"],
+  "11": ["ready", "AGREES"],
+  "12": ["blocked", "PROGRAM_SCOPE"],
+  "13": ["blocked", "PROFILE_INVALID"],
+  "14": ["ready", "AGREES"],
+  "15": ["ready", "AGREES"],
+  "16": ["blocked", "LIFECYCLE_MISMATCH"],
+  "17": ["blocked", "FUTURE_SNAPSHOT"],
+  "18": ["ready", "AGREES"]
+}
